@@ -1,0 +1,7 @@
+result
+result-*
+*.iso
+.DS_Store
+*.qcow2
+*.fd
+
